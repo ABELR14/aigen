@@ -1,0 +1,8 @@
+google-genai
+streamlit
+pandas
+scikit-learn
+PyMuPDF
+SQLAlchemy
+pydantic
+python-dotenv
